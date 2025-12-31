@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome 2026 | Happy New Year</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="stars-container"></div>
+    <canvas id="surprise-canvas"></canvas>
+
+    <main class="container">
+      <!-- Input Section -->
+      <section id="input-section" class="glass-card fade-in">
+        <h1 class="title">Welcome <span>2026</span></h1>
+        <p class="subtitle">A special surprise awaits you...</p>
+        <div class="input-group">
+          <input
+            type="text"
+            id="name-input"
+            placeholder="Enter your name..."
+            autocomplete="off"
+          />
+          <button id="start-btn">Celebrate</button>
+        </div>
+      </section>
+
+      <!-- Welcome Section (Hidden by default) -->
+      <section id="welcome-section" class="glass-card hidden">
+        <h2 class="welcome-msg">
+          Welcome, <span id="display-name">Suresh</span>!
+        </h2>
+        <div class="year-display">
+          <span class="digit">2</span>
+          <span class="digit">0</span>
+          <span class="digit">2</span>
+          <span class="digit">6</span>
+        </div>
+        <h1 class="hny-text">Happy New Year</h1>
+        <p class="message">
+          Wishing you a New Year filled with new opportunities, steady growth,
+          and continued success in your professional journey.
+        </p>
+
+        <div class="countdown" id="countdown">
+          <div class="time-part">
+            <span id="days">00</span>
+            <label>Days</label>
+          </div>
+          <div class="time-part">
+            <span id="hours">00</span>
+            <label>Hours</label>
+          </div>
+          <div class="time-part">
+            <span id="minutes">00</span>
+            <label>Mins</label>
+          </div>
+          <div class="time-part">
+            <span id="seconds">00</span>
+            <label>Secs</label>
+          </div>
+        </div>
+      </section>
+
+      <footer class="creator-credit">
+        Created with ❤️ by <span>Suresh</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
